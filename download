@@ -1,0 +1,9 @@
+/target
+/dist
+/data
+/Madify.exe
+/google.json
+/Madify-lama.exe
+/server/.wrangler
+/server/.dev.vars
+/server/node_modules
